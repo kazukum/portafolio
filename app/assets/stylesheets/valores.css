@@ -1,0 +1,205 @@
+.valor {
+    width: 150px;  /* Asegura que ancho y alto sean iguales */
+    height: 150px; 
+    background: linear-gradient(346deg, rgba(61,107,198,1) 0%, rgba(75,139,201,1) 35%, rgba(192,226,233,1) 100%);
+    text-shadow: 1px 1px black;
+    color: var(--color-blanco);
+    padding: 1em; /* Puede afectar la forma, ajústalo si es necesario */
+    border-radius: 50%; /* Hace que el div sea un círculo */
+    display: flex; /* Centra el contenido */
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+    transition: transform 0.3s ease-in-out;
+}
+
+.valor2 {
+    width: 150px;  /* Asegura que ancho y alto sean iguales */
+    height: 150px; 
+    background: linear-gradient(346deg, rgba(61,107,198,1) 0%, rgba(75,139,201,1) 35%, rgba(192,226,233,1) 100%);
+    color: var(--color-blanco);
+    padding: 1em; /* Puede afectar la forma, ajústalo si es necesario */
+    border-radius: 50%; /* Hace que el div sea un círculo */
+    display: flex; /* Centra el contenido */
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+    transition: transform 0.3s ease-in-out;
+}
+
+.valor3{
+ 
+    background-color: #0a0a2a;
+    color: var(--color-blanco);
+    padding: 12px 20px;
+    border: none;
+    border-radius: 50px;
+    cursor: pointer;
+    font-size: 16px;
+   
+    display: flex; /* Centra el contenido */
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+    transition: transform 0.3s ease-in-out;
+}
+.valor-populares2{
+    display: none;
+}
+.nav2{
+    display: none;
+    background: transparent;
+    text-align: center;
+    padding: 6em 4em;
+   
+  
+    color: var(--color-negro);
+ 
+}
+@media (max-width: 600px) {
+	.valor {
+		width: 15px;
+        height: 15px;
+        font-size: 10px;
+      
+
+	}
+    .valor2{
+        width: 80px;
+        height: 80px;
+        font-size: 10px;
+    }
+    .valor-populares{
+        display: none;
+    }
+    .logo{
+        display: none;
+    }
+    .valor-populares2{
+        display: block;
+
+    }
+    .nav2{
+        display: block;
+        background: transparent;
+    }
+
+}
+
+@media (min-width: 600px) and (max-width: 991px)  {
+    .valor {
+		width: 80px;
+        height: 80px;
+        font-size: 10px;
+	}
+    .valor2{
+        width: 80px;
+        height: 80px;
+        font-size: 10px;
+    }
+}
+@media (min-width: 600px) and (max-width: 800px)  {
+    .valor-populares{
+        display: none;
+    }
+    .logo{
+        display: none;
+    }
+    .valor-populares2{
+        display: block;
+       
+
+    }
+    .nav2{
+        display: block;
+        background: transparent;
+    }
+}
+
+
+.valor:hover{
+    transform: scale(1.6);
+}
+.valor2:hover{
+    transform: scale(1.6);
+}
+
+.valor-populares {
+    text-align: center;
+    padding: 6em 4em;
+    
+    background-color: #f8f9fa; 
+    color: #222; /* Negro elegante */
+}
+
+.valor-populares2 {
+    text-align: center;
+    padding: 6em 4em;
+   
+    background: var(--color-blanco);
+    color: var(--color-negro);
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+}
+
+
+.menu2-button {
+    background: linear-gradient(135deg, #72c6ef, #004e92);
+    color: white;
+    padding: 10px 20px;
+    border: none;
+    cursor: pointer;
+    font-size: 16px;
+    
+}
+.menu3-button {
+    background: linear-gradient(135deg, #72c6ef, #004e92);
+    color: white;
+    padding: 10px 20px;
+    border: none;
+    cursor: pointer;
+    font-size: 16px;
+    
+}
+
+.menu2 {
+    display: none;
+    position: absolute;
+    background-color: white;
+    min-width: 150px;
+    box-shadow: 0px 4px 8px rgba(0, 0, 0, 0.2);
+    border-radius: 5px;
+    z-index: 1;
+}
+.menu3 {
+    display: none;
+    position: absolute;
+    background-color: white;
+    min-width: 150px;
+    box-shadow: 0px 4px 8px rgba(0, 0, 0, 0.2);
+    border-radius: 5px;
+    z-index: 1;
+}
+
+.menu2 a {
+    display: block;
+    padding: 10px;
+    color: black;
+    text-decoration: none;
+}
+.menu3 a {
+    display: block;
+    padding: 10px;
+    color: black;
+    text-decoration: none;
+}
+
+.menu2 a:hover {
+    background-color: #f1f1f1;
+}
+.menu3 a:hover {
+    background-color: #f1f1f1;
+}

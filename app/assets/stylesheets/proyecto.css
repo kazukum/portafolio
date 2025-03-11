@@ -1,0 +1,10 @@
+.proyecto {
+    text-align: center;
+    padding: 6em 4em;
+    border-radius: 20px;
+    background: var(--color-blanco);
+    color: var(--color-negro);
+    
+}
+
+

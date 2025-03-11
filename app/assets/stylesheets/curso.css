@@ -1,0 +1,66 @@
+.curso {
+    text-align: center;
+    padding: 6em 4em;
+    border-radius: 20px;
+    background: var(--color-blanco);
+    color: var(--color-negro);
+    
+}
+
+
+.image2-card {
+
+	padding: 0;
+	overflow: hidden;
+	display: flex;
+	justify-content: right;
+	align-items:flex-end;
+	width: 40%;
+	max-width: 100%;
+	border-radius: 10px;
+	
+}
+
+.image2-card img {
+	width: 50%;
+	height: 50%;
+	object-fit: cover; /* La imagen se ajusta manteniendo proporción */
+}
+
+
+.texto2 {
+    font-size: 16px;  /* Tamaño de fuente */
+    width: 50%;
+    line-height: 1; /* Espaciado entre líneas (ajústalo según necesites) */
+    
+    text-align: left; /* Alineación opcional */
+
+}
+/* */
+
+#img2{
+    text-align: center;
+    max-width: 35%;
+	
+}
+
+
+
+.image3-card {
+
+	padding: 0;
+	overflow: hidden;
+	display: flex;
+	justify-content: right;
+	align-items:center;
+	width: 40%;
+	max-width: 100%;
+	border-radius: 10px;
+	
+}
+
+.image3-card img {
+	width: 50%;
+	height: 50%;
+	object-fit: cover; /* La imagen se ajusta manteniendo proporción */
+}
